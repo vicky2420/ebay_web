@@ -1,0 +1,179 @@
+.nav1{
+    display: flex;
+    flex-direction: row;
+    height:15px;
+    padding-top: 10px;
+    font-size: 13px;
+    justify-content:space-between;
+}
+
+.left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+.one{
+   padding-left: 40px;
+   display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap:5px;
+    width:200px;
+}
+.two{
+    padding-left: 20px;
+    gap:25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    width:400px;
+}
+
+ .right{
+    display: flex;
+    width:400px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+
+ .mainnav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 55px;
+    justify-content: space-evenly;
+ }
+ .category{
+    font-size: 12px;
+    opacity: 0.8;
+ }
+
+
+.searchbar{
+    display: flex;
+    flex-direction: row;
+     border: 3px solid black;
+     border-radius: 20px;
+     justify-content: space-between;
+    width:1000px;
+}
+.searchbar input{
+    padding-left: 50px;
+    margin: 5px;
+    border: transparent;
+}
+.search{
+    width:150px;
+    height: 38px;
+    border-color: transparent;
+    background-color: rgb(38, 101, 248);
+    color: white;
+    border-radius: 40px;
+}
+.all{
+    border: 1px solid black;
+    padding-left: 10px;
+    border-radius: 3px;
+    padding-top: 5px;
+    padding-right: 50px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+.adv{
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.nav2{
+    margin-top: 30px;
+    padding-left: 30px;
+}
+
+.luxury h1{
+    font-weight: bold;
+    padding-left: 30px;
+    margin-bottom: 30px;
+}
+
+
+.leftt{
+    overflow: hidden;
+}
+
+.brand{
+    padding-left: 30px;
+}
+
+.brand div{
+    font-size: 14px;
+    font-weight: 90px;
+    line-height: 30px;
+}
+
+.step1{
+    margin-top: 40px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.step1 h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+.shopmore {
+    margin-top: 20px;
+    text-align: center;
+}
+.shopmore h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+.car{
+    margin-top: 40px;
+    text-align: center;
+}
+.car h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+
+.step2{
+    background-image: url(./P&A/Screenshot\ 2025-06-22\ 192045.png);
+     border-radius: 15px;
+     width:1230px;
+     height:375px;
+     color: black;
+      padding-left: 25px;
+     padding-top: 30px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.last{
+    text-align: left;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+
+.foot{
+    display: flex;
+    flex-direction: row;
+    padding-left: 40px;
+    gap:20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.copyright{
+    padding-left: 40px;
+    font-size: 13px;
+}

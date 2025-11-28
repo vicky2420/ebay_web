@@ -1,0 +1,295 @@
+.nav1{
+    display: flex;
+    flex-direction: row;
+    height:15px;
+    padding-top: 10px;
+    font-size: 13px;
+    justify-content:space-between;
+}
+
+.left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+.one{
+   padding-left: 40px;
+   display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap:5px;
+    width:200px;
+}
+.two{
+    padding-left: 20px;
+    gap:25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    width:400px;
+}
+
+ .right{
+    display: flex;
+    width:400px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+
+ .mainnav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 55px;
+    justify-content: space-evenly;
+ }
+ .category{
+    font-size: 12px;
+    opacity: 0.8;
+ }
+
+
+.searchbar{
+    display: flex;
+    flex-direction: row;
+     border: 3px solid black;
+     border-radius: 20px;
+     justify-content: space-between;
+    width:1000px;
+}
+.searchbar input{
+    padding-left: 50px;
+    margin: 5px;
+    border: transparent;
+}
+.search{
+    width:150px;
+    height: 38px;
+    border-color: transparent;
+    background-color: rgb(38, 101, 248);
+    color: white;
+    border-radius: 40px;
+}
+.all{
+    border: 1px solid black;
+    padding-left: 10px;
+    border-radius: 3px;
+    padding-top: 5px;
+    padding-right: 50px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+.adv{
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.nav2{
+    margin-top: 30px;
+    padding-left: 30px;
+}
+
+.luxury h1{
+    font-weight: bold;
+    padding-left: 30px;
+    margin-bottom: 30px;
+}
+
+.leftt{
+    overflow: hidden;
+}
+
+.brand{
+    padding-left: 30px;
+}
+
+.dot{
+    opacity: 0.5;
+}
+
+
+.step1{
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+.onee{
+    background-image: url(./sneakers/End/3.jpg);
+     border-radius: 15px;
+     width:1230px;
+     height:380px;
+     color: black;
+     padding-left: 25px;
+     padding-top: 30px;
+}
+.find1{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+    padding: 6px;
+    width:130px;
+    margin-top: 40px;
+}
+
+
+.lastrelease {
+    margin-top: 20px;
+    text-align: center;
+}
+.lastrelease h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+.sneakers{
+    margin-top: 40px;
+    text-align: center;
+}
+.sneakers h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+
+.step2{
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.twoo{
+    background-image: url(./sneakers/End/2.jpg);
+     border-radius: 15px;
+     width:1230px;
+     height:375px;
+     color: black;
+      padding-left: 25px;
+     padding-top: 30px;
+}
+
+.find2{
+    border-radius: 20px;
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    padding: 6px;
+    width:130px;
+    margin-top: 20px;
+}
+
+.nike {
+    margin-top: 40px;
+    text-align: center;
+}
+.nike h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+
+
+.step3{
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.three{
+    background-image: url(./sneakers/End/4.jpg);
+     border-radius: 15px;
+     width:1230px;
+     height:375px;
+     color: black;
+      padding-left: 25px;
+     padding-top: 30px;
+}
+
+.find3{
+    border-radius: 20px;
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    padding: 6px;
+    width:130px;
+    margin-top: 20px;
+}
+
+
+.adidas {
+    margin-top: 40px;
+    text-align: center;
+}
+.adidas h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+.step4{
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.four{
+    background-image: url(./sneakers/End/1.jpg);
+     border-radius: 15px;
+     width:1230px;
+     height:410px;
+     color: white;
+      padding-left: 25px;
+     padding-top: 30px;
+}
+
+.find4{
+    border-radius: 20px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 6px;
+    width:130px;
+    margin-top: 20px;
+}
+
+.favorite {
+    margin-top: 40px;
+    text-align: center;
+}
+.favorite h3{
+    text-align: left;
+    font-weight: bold;
+}
+
+
+.last{
+    text-align: left;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.last img{
+    border-radius: 10px;
+    gap:30px;
+}
+
+.about{
+    margin-top: 40px;
+    text-align: left;
+}
+.about h6{
+    font-weight: bold;
+}
+
+.foot{
+    display: flex;
+    flex-direction: row;
+    padding-left: 40px;
+    gap:20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.copyright{
+    padding-left: 40px;
+    font-size: 13px;
+}

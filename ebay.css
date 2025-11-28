@@ -1,0 +1,277 @@
+.nav1{
+    display: flex;
+    flex-direction: row;
+    height:15px;
+    padding-top: 10px;
+    font-size: 13px;
+    justify-content:space-between;
+}
+
+.left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+.one{
+   padding-left: 40px;
+   display: flex;
+    flex-direction: row;
+    align-items: center; 
+    gap:5px;
+    width:200px;
+}
+.two{
+    padding-left: 20px;
+    gap:25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    width:400px;
+}
+
+ .right{
+    display: flex;
+    width:400px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+
+ .mainnav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 55px;
+    justify-content: space-evenly;
+ }
+ .category{
+    font-size: 12px;
+    opacity: 0.8;
+ }
+
+ .nav2{
+    display: flex;
+    flex-direction: row;
+    font-size: 13px;
+    padding-left: 200px;
+    padding-right: 200px;
+    justify-content:space-evenly;
+    margin-bottom: 30px;
+}
+.searchbar{
+    display: flex;
+    flex-direction: row;
+     border: 3px solid black;
+     border-radius: 20px;
+     justify-content: space-between;
+    width:1000px;
+}
+.searchbar input{
+    padding-left: 50px;
+    margin: 5px;
+    border: transparent;
+}
+.search{
+    width:150px;
+    height: 38px;
+    border-color: transparent;
+    background-color: rgb(38, 101, 248);
+    color: white;
+    border-radius: 40px;
+}
+.all{
+    border: 1px solid black;
+    padding-left: 10px;
+    border-radius: 3px;
+    padding-top: 5px;
+    padding-right: 50px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+.adv{
+    font-size: 13px;
+    opacity: 0.8;
+}
+img{
+    border-radius: 30px;
+}
+
+.carousel-inner{
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    overflow: hidden;
+}
+.end{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+.endd{
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    height: 120px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    justify-content: space-between;
+}
+.sh{
+    padding-top: 20px;
+    padding-right: 40px;
+}
+.shop{
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: white;
+    height:35px;
+    font-weight: bold;
+    align-items: center;
+    width: 100px;
+}
+
+.explore{
+    padding:5px;
+    border-color: transparent;
+    border-radius: 20px;
+    padding-left: 45px;
+    padding-right: 45px;
+}
+.container{
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+
+
+.items{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto auto;
+    margin-bottom: 30px;
+    padding-left: 45px;
+    overflow-x: auto;
+    max-width: 2000px;
+    justify-content: space-evenly;
+}
+.today{
+    border: 1px solid black;
+    border-radius: 15px;
+    height: 250px;
+    width: 280px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+.today h3{
+    font-weight: bold;
+}
+.it{
+    background-color: white;
+    color: black;
+    border-radius: 15px;
+    padding: 5px;
+    width: 100px;
+    font-weight: bold;
+}
+
+
+
+.card1{
+    padding-left: 20px;
+}
+
+.price{
+    display: flex;
+    gap:5px;  
+}
+.offer{
+    font-weight: bold;
+}
+.regular{
+    text-decoration: line-through;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+
+
+
+
+
+.bot{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.bottomimage{
+    background-image: url(./bottom.jpg);
+    padding: 95px;
+    background-size: cover;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+
+
+
+.last {
+      background-color: whitesmoke;
+      border-top: 1px solid rgb(182, 181, 181);
+    }
+
+    .roww {
+      display: flex;
+      height:400px;
+      padding: 5px;
+      justify-content: space-between;
+    }
+
+    .column {
+        padding-left: 45px;
+        padding-right: 45px;
+       display:flex;
+       flex-direction: column;
+    }
+
+
+    .column h4 {
+      margin-bottom: 10px;
+      font-size: 14px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .column div {
+      font-size: 12px;
+      margin: 6px 0;
+      color: #333;
+    }
+    
+    .us{
+        border:1px solid black;
+        border-radius: 10px;
+        padding:10px;
+        text-align: center;
+    }
+
+    .bott {
+      text-align: center;
+      font-size: 12px;
+      color: gray;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      border-color: 1px solid whitesmoke;
+      padding-top: 15px;
+    }
+
