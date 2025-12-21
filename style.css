@@ -150,6 +150,10 @@ img{
     font-weight: bold;
     margin-bottom: 30px;
 }
+.container a {
+    text-decoration: none;
+    color: black;
+}
 
 
 
